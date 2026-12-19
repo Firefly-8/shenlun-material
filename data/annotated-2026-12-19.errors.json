@@ -1,0 +1,9 @@
+[
+  {
+    "id": "hnrb-2026-12-19-1813046",
+    "title": "张罗新家 温暖过冬",
+    "url": "http://epaper.voc.com.cn/hnrb/html/2026-12/19/content_1813046.htm",
+    "error": "ApiError: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"output new_sensitive (1027)\"},\"request_id\":\"077648ff34c9be3b0ca412a26f2118a9\"}",
+    "attempts": 3
+  }
+]
